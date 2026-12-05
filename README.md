@@ -44,5 +44,11 @@ I'm an AI & Data Science graduate passionate about Artificial Intelligence, Mach
 Continuously improving my skills, exploring new technologies, and working towards building innovative AI-powered solutions.
 
 ### 🤝 Let's Connect
+### 🤝 Let's Connect
+
+- **LinkedIn:** [Abd El Rahman Hammad](https://www.linkedin.com/in/abd-el-rahman-hammad-2b961b420/)
+- **GitHub:** [Abd El Rahman Hammad](https://github.com/abdulrahman-hammad)
+
+
 
 Always open to learning, collaboration, and new opportunities in Artificial Intelligence and Data Science.
