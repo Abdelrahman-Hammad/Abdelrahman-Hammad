@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Abdulrahman Hammad 👋
 
-<!--
-**Abdelrahman-Hammad/Abdelrahman-Hammad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **AI & Data Science Graduate** | Zarqa University, Jordan
 
-Here are some ideas to get you started:
+I'm an AI & Data Science graduate passionate about Artificial Intelligence, Machine Learning, and Data Science. I enjoy solving problems, exploring emerging technologies, and developing intelligent solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+
+**Programming**
+- Python
+
+**Artificial Intelligence & Machine Learning**
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing (NLP)
+
+**Data Science & Analysis**
+- NumPy
+- Pandas
+- Scikit-learn
+- Data Preprocessing & Visualization
+
+**Deep Learning Frameworks**
+- TensorFlow
+- PyTorch
+
+**Other Technologies**
+- SQL
+- Git & GitHub
+- Basic Web Development
+
+### 🧠 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Data Science
+- Computer Vision
+- Natural Language Processing
+- AI Research & Development
+
+### 🌱 Always Learning
+
+Continuously improving my skills, exploring new technologies, and working towards building innovative AI-powered solutions.
+
+### 🤝 Let's Connect
+
+Always open to learning, collaboration, and new opportunities in Artificial Intelligence and Data Science.
