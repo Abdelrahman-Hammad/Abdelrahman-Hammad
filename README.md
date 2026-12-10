@@ -1,54 +1,51 @@
-# Hi, I'm Abdulrahman Hammad 👋
+# Hi, I'm Abdelrahman Hammad 👋
 
-🎓 **AI & Data Science Graduate** | Zarqa University, Jordan
+**Artificial Intelligence & Data Science Student** at Zarqa University, Jordan · Expected graduation: June 2027
 
-I'm an AI & Data Science graduate passionate about Artificial Intelligence, Machine Learning, and Data Science. I enjoy solving problems, exploring emerging technologies, and developing intelligent solutions.
+I'm a fourth-year AI & Data Science student interested in **Machine Learning, Deep Learning, Computer Vision, and Data Science**.
+I use Python for data analysis and modeling, and I'm building projects here to turn what I study into practical work.
 
-### 💻 Technical Skills
+📍 Amman, Jordan · 💼 Open to entry-level roles and internships in AI and Data Science
 
-**Programming**
-- Python
+---
 
-**Artificial Intelligence & Machine Learning**
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Natural Language Processing (NLP)
+## 🛠️ Skills
 
-**Data Science & Analysis**
-- NumPy
-- Pandas
-- Scikit-learn
-- Data Preprocessing & Visualization
+**Languages**
+Python · C# · Java (Basic) · HTML/CSS (Basic)
 
-**Deep Learning Frameworks**
-- TensorFlow
-- PyTorch
+**AI & Data**
+Machine Learning · Deep Learning · Computer Vision · Digital Image Processing · Data Preprocessing · Data Analysis
 
-**Other Technologies**
-- SQL
-- Git & GitHub
-- Basic Web Development
+**Libraries & Tools**
+Scikit-learn · Pandas · NumPy · Matplotlib · Jupyter · Google Colab · Git · GitHub · VS Code
+---
 
-### 🧠 Areas of Interest
+## 📚 Relevant Coursework
 
-- Artificial Intelligence
-- Machine Learning & Deep Learning
-- Data Science
-- Computer Vision
-- Natural Language Processing
-- AI Research & Development
+Machine Learning · Deep Learning · Computer Vision · Digital Image Processing
 
-### 🌱 Always Learning
+---
 
-Continuously improving my skills, exploring new technologies, and working towards building innovative AI-powered solutions.
+## 🏅 Certifications
 
-### 🤝 Let's Connect
-### 🤝 Let's Connect
+| Certificate | Issuer | Date |
+|---|---|---|
+| Python Essentials 1 & 2 | Cisco Networking Academy | May 2026 |
+| Foundational C# with Microsoft | Microsoft | May 2026 |
+| Data Science Essentials with Python | Cisco Networking Academy | May 2026 |
+| 1 Million Prompters (Certificate of Completion) | Dubai Centre for Artificial Intelligence | Aug 2026 |
 
-- **LinkedIn:** [Abd El Rahman Hammad](https://www.linkedin.com/in/abd-el-rahman-hammad-2b961b420/)
-- **GitHub:** [Abd El Rahman Hammad](https://github.com/abdulrahman-hammad)
+---
 
+## 🚀 Projects
 
+I'm currently organizing and uploading my projects. Check my repositories for updates.
 
-Always open to learning, collaboration, and new opportunities in Artificial Intelligence and Data Science.
+---
+
+## 🤝 Let's Connect
+
+- **LinkedIn:** [Abdelrahman Hammad](https://www.linkedin.com/in/abd-el-rahman-hammad-2b961b420/)
+- **Email:** [abdelrahmanhammad04@gmail.com](mailto:abdelrahmanhammad04@gmail.com)
+- **GitHub:** [Abdelrahman-Hammad](https://github.com/Abdelrahman-Hammad)
